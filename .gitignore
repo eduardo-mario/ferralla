@@ -1,0 +1,15 @@
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+*.xlsx
+*.svg
+despiece.json
+ejemplo.json
+errores_test.json
+informe.html
+informe.pdf
+plano_prueba.pdf
+test_dxf.json
+output/
