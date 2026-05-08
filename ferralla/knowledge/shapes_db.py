@@ -1,0 +1,105 @@
+from typing import Optional
+
+SHAPE_TEMPLATES = {
+    "00": {
+        "codigo": "00",
+        "nombre": "Recta",
+        "n_segmentos": 1,
+        "angulos": [],
+        "es_cerrado": False,
+        "descripcion": "Barra recta sin dobleces",
+    },
+    "01": {
+        "codigo": "01",
+        "nombre": "L / Esquadra",
+        "n_segmentos": 2,
+        "angulos": [90],
+        "es_cerrado": False,
+        "descripcion": "Barra con un doblez a 90°",
+    },
+    "02": {
+        "codigo": "02",
+        "nombre": "U / Balcón",
+        "n_segmentos": 3,
+        "angulos": [90, 90],
+        "es_cerrado": False,
+        "descripcion": "Barra con dos dobleces a 90° (forma de U)",
+    },
+    "03": {
+        "codigo": "03",
+        "nombre": "Z / Quebrada / Cranked",
+        "n_segmentos": 3,
+        "angulos": [135, 135],
+        "es_cerrado": False,
+        "descripcion": "Barra quebrada con dos dobleces a 135°",
+    },
+    "04": {
+        "codigo": "04",
+        "nombre": "Estribo cerrado 4 lados",
+        "n_segmentos": 4,
+        "angulos": [90, 90, 90, 90],
+        "es_cerrado": True,
+        "descripcion": "Estribo rectangular cerrado",
+    },
+    "05": {
+        "codigo": "05",
+        "nombre": "Estribo 5 lados",
+        "n_segmentos": 5,
+        "angulos": [90, 90, 90, 90, 90],
+        "es_cerrado": True,
+        "descripcion": "Estribo de 5 lados (pentagonal cerrado)",
+    },
+    "06": {
+        "codigo": "06",
+        "nombre": "Horquilla / Bent-up",
+        "n_segmentos": 3,
+        "angulos": [45, 45],
+        "es_cerrado": False,
+        "descripcion": "Barra con dos dobleces a 45° (horquilla)",
+    },
+    "07": {
+        "codigo": "07",
+        "nombre": "Redondo / Zuncho / Circular",
+        "n_segmentos": 0,
+        "angulos": [360],
+        "es_cerrado": True,
+        "descripcion": "Barra circular cerrada (zuncho, anillo)",
+        "es_circular": True,
+    },
+    "08": {
+        "codigo": "08",
+        "nombre": "Gancho 180°",
+        "n_segmentos": 2,
+        "angulos": [180],
+        "es_cerrado": False,
+        "descripcion": "Barra con gancho de 180°",
+    },
+    "09": {
+        "codigo": "09",
+        "nombre": "Omega / Ménsula corta",
+        "n_segmentos": 5,
+        "angulos": [90, 135, 135, 90],
+        "es_cerrado": False,
+        "descripcion": "Barra para ménsula corta (forma omega)",
+    },
+    "10": {
+        "codigo": "10",
+        "nombre": "Ménsula larga",
+        "n_segmentos": 6,
+        "angulos": [90, 135, 135, 135, 135, 90],
+        "es_cerrado": False,
+        "descripcion": "Barra para ménsula larga",
+    },
+    "11": {
+        "codigo": "11",
+        "nombre": "Estribo U cerrado con patillas",
+        "n_segmentos": 5,
+        "angulos": [90, 90, 90, 135, 135],
+        "es_cerrado": True,
+        "descripcion": "Estribo en U con patillas a 135°",
+    },
+}
+
+
+def get_shape_template(codigo: str) -> Optional[dict]:
+    return SHAPE_TEMPLATES.get(codigo)

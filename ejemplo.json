@@ -1,0 +1,123 @@
+{
+  "obra": "Edificio Residencial",
+  "normativa": "EHE",
+  "barras": [
+    {
+      "marca": "B01",
+      "codigo_forma": "00",
+      "dimensiones": [
+        6000
+      ],
+      "diametro": 16,
+      "acero": "B500SD",
+      "cantidad": 4,
+      "recubrimiento": 30,
+      "separacion": null,
+      "ubicacion": "viga_V101_inferior",
+      "notas": []
+    },
+    {
+      "marca": "B02",
+      "codigo_forma": "01",
+      "dimensiones": [
+        1200,
+        300
+      ],
+      "diametro": 12,
+      "acero": "B500SD",
+      "cantidad": 8,
+      "recubrimiento": 25,
+      "separacion": null,
+      "ubicacion": "viga_V101_superior",
+      "notas": []
+    },
+    {
+      "marca": "E01",
+      "codigo_forma": "04",
+      "dimensiones": [
+        250,
+        400,
+        250,
+        400
+      ],
+      "diametro": 8,
+      "acero": "B500SD",
+      "cantidad": 24,
+      "recubrimiento": 25,
+      "separacion": 200,
+      "ubicacion": "viga_V101_estribos",
+      "notas": []
+    },
+    {
+      "marca": "B03",
+      "codigo_forma": "03",
+      "dimensiones": [
+        2000,
+        400,
+        2000
+      ],
+      "diametro": 20,
+      "acero": "B500SD",
+      "cantidad": 6,
+      "recubrimiento": 35,
+      "separacion": null,
+      "ubicacion": "losa_L01_inferior",
+      "notas": [
+        "armadura_principal"
+      ]
+    },
+    {
+      "marca": "P01",
+      "codigo_forma": "04",
+      "dimensiones": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "diametro": 10,
+      "acero": "B500SD",
+      "cantidad": 18,
+      "recubrimiento": 30,
+      "separacion": 150,
+      "ubicacion": "pilar_P03_estribos",
+      "notas": [
+        "zona_sismica"
+      ]
+    },
+    {
+      "marca": "B04",
+      "codigo_forma": "02",
+      "dimensiones": [
+        3000,
+        800,
+        3000
+      ],
+      "diametro": 25,
+      "acero": "B500SD",
+      "cantidad": 3,
+      "recubrimiento": 40,
+      "separacion": null,
+      "ubicacion": "zapata_Z01_inferior",
+      "notas": []
+    },
+    {
+      "marca": "B05",
+      "codigo_forma": "02",
+      "dimensiones": [
+        1600,
+        600,
+        500
+      ],
+      "diametro": 16,
+      "acero": "B500SD",
+      "cantidad": 10,
+      "recubrimiento": 30,
+      "separacion": null,
+      "ubicacion": "viga_V102_armadura_montaje",
+      "notas": [
+        "barra_U_con_patillas"
+      ]
+    }
+  ]
+}

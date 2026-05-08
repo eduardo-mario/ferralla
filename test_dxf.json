@@ -1,0 +1,66 @@
+{
+  "obra": "Importado DXF: test_barras.dxf",
+  "normativa": "EHE",
+  "barras": [
+    {
+      "marca": "DXF_B01",
+      "codigo_forma": "00",
+      "dimensiones": [
+        6000.0
+      ],
+      "diametro": 16,
+      "acero": "B500SD",
+      "cantidad": 1,
+      "recubrimiento": 20,
+      "ubicacion": "DXF_desconocida",
+      "desarrollo_mm": 6000.0,
+      "peso_kg": 9.47
+    },
+    {
+      "marca": "DXF_B02",
+      "codigo_forma": "04",
+      "dimensiones": [
+        300.0,
+        500.0,
+        300.0,
+        500.0
+      ],
+      "diametro": 8,
+      "acero": "B500SD",
+      "cantidad": 1,
+      "recubrimiento": 20,
+      "ubicacion": "DXF_desconocida",
+      "desarrollo_mm": 1600.0,
+      "peso_kg": 0.63
+    },
+    {
+      "marca": "DXF_B03",
+      "codigo_forma": "01",
+      "dimensiones": [
+        1200.0,
+        300.0
+      ],
+      "diametro": 12,
+      "acero": "B500SD",
+      "cantidad": 1,
+      "recubrimiento": 20,
+      "ubicacion": "DXF_desconocida",
+      "desarrollo_mm": 1500.0,
+      "peso_kg": 1.33
+    },
+    {
+      "marca": "DXF_B04",
+      "codigo_forma": "07",
+      "dimensiones": [
+        1000.0
+      ],
+      "diametro": 16,
+      "acero": "B500SD",
+      "cantidad": 1,
+      "recubrimiento": 20,
+      "ubicacion": "DXF_desconocida",
+      "desarrollo_mm": 3141.6,
+      "peso_kg": 4.96
+    }
+  ]
+}

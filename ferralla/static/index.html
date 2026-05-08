@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ferralla - Despiece de armaduras</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="logo">&#9874; Ferralla</div>
+  <div class="subtitle">v0.1.0</div>
+  <nav>
+    <button class="nav-btn active" data-tab="upload">Subir archivo</button>
+    <button class="nav-btn" data-tab="manual">Entrada manual</button>
+    <button class="nav-btn" data-tab="forms">Formas</button>
+  </nav>
+  <div class="sidebar-footer">
+    <div class="status" id="status"></div>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- Tab: Upload -->
+  <div class="tab-content active" id="tab-upload">
+    <h2>Subir archivo</h2>
+    <p class="desc">JSON, DXF, PDF o IFC</p>
+
+    <div class="dropzone" id="dropzone">
+      <div class="dropzone-icon">&#128196;</div>
+      <div class="dropzone-text">Arrastra un archivo aquí o haz clic para seleccionar</div>
+      <div class="dropzone-hint">JSON · DXF · PDF · IFC</div>
+      <input type="file" id="file-input" accept=".json,.dxf,.pdf,.ifc" hidden>
+    </div>
+
+    <div class="normativa-select">
+      <label>Normativa:</label>
+      <select id="upload-normativa">
+        <option value="EHE">EHE (España)</option>
+        <option value="BS_8666">BS 8666 (UK)</option>
+        <option value="ACI_315">ACI 315 (USA)</option>
+      </select>
+    </div>
+
+    <div id="upload-progress" class="progress" hidden>
+      <div class="progress-bar"></div>
+      <div class="progress-text">Procesando...</div>
+    </div>
+  </div>
+
+  <!-- Tab: Manual Input -->
+  <div class="tab-content" id="tab-manual">
+    <h2>Entrada manual</h2>
+    <p class="desc">Introduce los datos de las barras</p>
+
+    <div class="manual-header">
+      <input type="text" id="obra-name" placeholder="Nombre de la obra" value="Obra">
+      <select id="manual-normativa">
+        <option value="EHE">EHE</option>
+        <option value="BS_8666">BS 8666</option>
+        <option value="ACI_315">ACI 315</option>
+      </select>
+      <button class="btn btn-add" id="add-barra-btn">+ Añadir barra</button>
+    </div>
+
+    <div id="barras-list"></div>
+
+    <div class="manual-actions">
+      <button class="btn btn-primary" id="manual-procesar">Procesar</button>
+    </div>
+  </div>
+
+  <!-- Tab: Formas -->
+  <div class="tab-content" id="tab-forms">
+    <h2>Formas de doblado</h2>
+    <p class="desc">Catálogo de formas normalizadas</p>
+    <div id="formas-grid"></div>
+  </div>
+
+  <!-- Results -->
+  <div id="results" hidden>
+    <div class="results-tabs">
+      <button class="res-tab active" data-res="resumen">Resumen</button>
+      <button class="res-tab" data-res="barras">Barras</button>
+      <button class="res-tab" data-res="plano">Plano</button>
+      <button class="res-tab" data-res="validacion">Validación</button>
+      <button class="res-tab" data-res="exportar">Exportar</button>
+    </div>
+
+    <div class="res-content active" id="res-resumen"></div>
+    <div class="res-content" id="res-barras"></div>
+    <div class="res-content" id="res-plano"></div>
+    <div class="res-content" id="res-validacion"></div>
+    <div class="res-content" id="res-exportar"></div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
